@@ -1,0 +1,261 @@
+{
+  "studio": "MS Studio",
+  "owner": "Mohamed Salam",
+  "projects": {
+    "ask": {
+      "image_count": 8,
+      "images": [
+        {
+          "file": "assets/images/ask/ask-01.jpg",
+          "original": "1.jpg",
+          "dimensions": [
+            1800,
+            2234
+          ]
+        },
+        {
+          "file": "assets/images/ask/ask-02.jpg",
+          "original": "13079b2c501ddab9.jpg",
+          "dimensions": [
+            1800,
+            2234
+          ]
+        },
+        {
+          "file": "assets/images/ask/ask-03.jpg",
+          "original": "Slide_3.jpg",
+          "dimensions": [
+            1800,
+            2234
+          ]
+        },
+        {
+          "file": "assets/images/ask/ask-04.jpg",
+          "original": "b4e4170e273eae73.jpg",
+          "dimensions": [
+            1800,
+            2234
+          ]
+        },
+        {
+          "file": "assets/images/ask/ask-05.jpg",
+          "original": "b586f5948a4ad727.jpg",
+          "dimensions": [
+            1800,
+            2234
+          ]
+        },
+        {
+          "file": "assets/images/ask/ask-06.jpg",
+          "original": "be5acd9a470f7963.jpg",
+          "dimensions": [
+            1800,
+            2234
+          ]
+        },
+        {
+          "file": "assets/images/ask/ask-07.jpg",
+          "original": "e7595bcce20e5a44.jpg",
+          "dimensions": [
+            1800,
+            2234
+          ]
+        },
+        {
+          "file": "assets/images/ask/ask-08.jpg",
+          "original": "magnific_ultraphotorealistic-cinem_2988780425.jpg",
+          "dimensions": [
+            1800,
+            2234
+          ]
+        }
+      ]
+    },
+    "match": {
+      "image_count": 7,
+      "images": [
+        {
+          "file": "assets/images/match/match-01.jpg",
+          "original": "Abstract_minimalist_composition._A_thin,_202605242140.jpeg",
+          "dimensions": [
+            1792,
+            2400
+          ]
+        },
+        {
+          "file": "assets/images/match/match-02.jpg",
+          "original": "Close-up_hero_shot_focusing_on_202605242143.jpeg",
+          "dimensions": [
+            1792,
+            2400
+          ]
+        },
+        {
+          "file": "assets/images/match/match-03.jpg",
+          "original": "Elegant_hero_shot_of_the_202605242144.jpeg",
+          "dimensions": [
+            1792,
+            2400
+          ]
+        },
+        {
+          "file": "assets/images/match/match-04.jpg",
+          "original": "Firefly (3).jpg",
+          "dimensions": [
+            1800,
+            2410
+          ]
+        },
+        {
+          "file": "assets/images/match/match-05.jpg",
+          "original": "Minimalist_campaign_image._A_close-up_202605242141.jpeg",
+          "dimensions": [
+            1792,
+            2400
+          ]
+        },
+        {
+          "file": "assets/images/match/match-06.jpg",
+          "original": "Minimalist_campaign_image._A_close-up_202605242143.jpeg",
+          "dimensions": [
+            1792,
+            2400
+          ]
+        },
+        {
+          "file": "assets/images/match/match-07.jpg",
+          "original": "Minimalist_campaign_image._Two_interlocking_202605242141.jpeg",
+          "dimensions": [
+            1792,
+            2400
+          ]
+        }
+      ]
+    },
+    "carmaleena": {
+      "image_count": 7,
+      "images": [
+        {
+          "file": "assets/images/carmaleena/carmaleena-01.jpg",
+          "original": "Create_a_luxury_jewelry_still_202605291509.jpeg",
+          "dimensions": [
+            1792,
+            2400
+          ]
+        },
+        {
+          "file": "assets/images/carmaleena/carmaleena-02.jpg",
+          "original": "Luxury_jewelry_campaign,_Frame_9__202605291448.jpeg",
+          "dimensions": [
+            1792,
+            2400
+          ]
+        },
+        {
+          "file": "assets/images/carmaleena/carmaleena-03.jpg",
+          "original": "Luxury_jewelry_campaign_portrait._A_202605291447.jpeg",
+          "dimensions": [
+            1792,
+            2400
+          ]
+        },
+        {
+          "file": "assets/images/carmaleena/carmaleena-04.jpg",
+          "original": "My_Heart_turquoise_necklace_202605291542.jpeg",
+          "dimensions": [
+            896,
+            1200
+          ]
+        },
+        {
+          "file": "assets/images/carmaleena/carmaleena-05.jpg",
+          "original": "Turquoise_heart_necklace_earring#U2026_202605291534.jpeg",
+          "dimensions": [
+            896,
+            1200
+          ]
+        },
+        {
+          "file": "assets/images/carmaleena/carmaleena-06.jpg",
+          "original": "Use_the_exact_female_model_202605291533.jpeg",
+          "dimensions": [
+            1792,
+            2400
+          ]
+        },
+        {
+          "file": "assets/images/carmaleena/carmaleena-07.jpg",
+          "original": "Use_the_exact_same_model_202605291451.jpeg",
+          "dimensions": [
+            1792,
+            2400
+          ]
+        }
+      ]
+    },
+    "posters": {
+      "image_count": 4,
+      "images": [
+        {
+          "file": "assets/images/posters/posters-01.jpg",
+          "original": "10b32da6-4c2f-4674-9286-2ceb177bd715.jpg",
+          "dimensions": [
+            900,
+            1600
+          ]
+        },
+        {
+          "file": "assets/images/posters/posters-02.jpg",
+          "original": "579e8b6e-7912-47d0-923e-70aabb5f1b25.jpg",
+          "dimensions": [
+            900,
+            1600
+          ]
+        },
+        {
+          "file": "assets/images/posters/posters-03.jpg",
+          "original": "dc3119bd-af90-42b0-973c-093fec77403a.jpg",
+          "dimensions": [
+            900,
+            1600
+          ]
+        },
+        {
+          "file": "assets/images/posters/posters-04.jpg",
+          "original": "f3fd94fe-d76b-4785-9e4e-2cbaa5d967f9.jpg",
+          "dimensions": [
+            900,
+            1600
+          ]
+        }
+      ]
+    }
+  },
+  "videos": [
+    {
+      "file": "assets/videos/video-01-ask.mp4",
+      "poster": "assets/video-posters/video-01.jpg",
+      "original": "cloud_ad1_2.mp4"
+    },
+    {
+      "file": "assets/videos/video-02-ask.mp4",
+      "poster": "assets/video-posters/video-02.jpg",
+      "original": "enhancor-video-gen.mp4"
+    },
+    {
+      "file": "assets/videos/video-03-showreel.mp4",
+      "poster": "assets/video-posters/video-03.jpg",
+      "original": "Final.mp4"
+    },
+    {
+      "file": "assets/videos/video-04-showreel.mp4",
+      "poster": "assets/video-posters/video-04.jpg",
+      "original": "Seiko.mp4"
+    },
+    {
+      "file": "assets/videos/video-05-showreel.mp4",
+      "poster": "assets/video-posters/video-05.jpg",
+      "original": "bc4fcd10c04fbd471401164b47ced79d.mp4"
+    }
+  ]
+}

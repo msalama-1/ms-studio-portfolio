@@ -1,0 +1,50 @@
+{
+  "studioName": "MS Studio",
+  "owner": "Mohamed Salam",
+  "positioning": "AI visuals studio for premium product campaigns, cinematic posters, and video-ready brand content.",
+  "tone": "Minimal, dark, calm, premium, editorial, luxury studio.",
+  "projects": {
+    "ask": {
+      "title": "ASK",
+      "type": "Perfume Campaign",
+      "description": "A warm desert-inspired fragrance campaign built around soft fabric, golden light, feminine elegance, and premium product storytelling.",
+      "hero": "assets/images/ask/ask-01.jpg"
+    },
+    "match": {
+      "title": "Match",
+      "type": "Perfume Campaign",
+      "description": "A minimalist product campaign using sculptural props, soft daylight, natural textures, and calm editorial compositions.",
+      "hero": "assets/images/match/match-02.jpg"
+    },
+    "carmaleena": {
+      "title": "Carmaleena",
+      "type": "Jewelry Campaign",
+      "description": "A luxury jewelry campaign for turquoise heart pieces, combining clean studio portraits, macro details, and refined product still life.",
+      "hero": "assets/images/carmaleena/carmaleena-03.jpg"
+    },
+    "posters": {
+      "title": "Posters",
+      "type": "Social Media Posters",
+      "description": "High-impact commercial posters designed for offers, fragrance launches, social media campaigns, and conversion-focused brand visuals.",
+      "hero": "assets/images/posters/posters-02.jpg"
+    },
+    "videos": {
+      "title": "Videos",
+      "type": "AI Video Ads",
+      "description": "Short AI-generated commercials and cinematic product videos prepared for social media and brand campaigns."
+    }
+  },
+  "services": [
+    "AI Product Photography",
+    "Perfume Campaign Visuals",
+    "Jewelry & Fashion Visuals",
+    "AI Video Ads",
+    "Social Media Posters",
+    "Campaign Concept & Storyboard"
+  ],
+  "contact": {
+    "email": "m.salama1918@gmail.com",
+    "whatsapp": "https://wa.me/966541214841",
+    "instagram": "https://instagram.com/1m.salama"
+  }
+}
